@@ -1,56 +1,70 @@
-# Welcome to your Expo app 👋
+# Warung Digital — [Domain: Warung Digital / E-Learning / Warung Digital]
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
+![AsyncStorage](https://img.shields.io/badge/AsyncStorage-Local_Persistence-00b894)
 
-## Get started
+> Warung Digital adalah aplikasi kasir dan pencatatan stok sederhana yang dirancang khusus untuk membantu pemilik UMKM warung mengelola usahanya secara efisien. Aplikasi ini menyelesaikan masalah pencatatan manual yang rentan salah dengan menyediakan fitur katalog barang, kalkulator transaksi real-time, dan penyimpanan riwayat penjualan otomatis. Dengan tampilan yang praktis, pemilik warung dapat memantau stok dan mempercepat proses transaksi harian dengan mudah.
+---
 
-1. Install dependencies
+## 📸 Screenshots
 
-   ```bash
-   npm install
-   ```
+| Login Screen | Home Screen | Feature Screen |
+|:---:|:---:|:---:|
+| ![Login](assets/screenshots/login.png) | ![Home](assets/screenshots/home.png) | ![Feature](assets/screenshots/feature.png) |
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## ✨ Fitur Utama
 
-In the output, you'll find options to open the app in a
+- [x] Login/Register dengan validasi form
+- [x] Daftar [item domain] dengan FlatList
+- [x] Detail [item] dengan navigasi Stack
+- [x] [Fitur spesifik domain]
+- [x] Foto via expo-image-picker / Lokasi via expo-location
+- [x] Data persisten dengan AsyncStorage
+- [x] Bottom Tab Navigation (4 tab)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🛠️ Tech Stack
 
-## Get a fresh project
+| Layer | Teknologi |
+|-------|-----------|
+| Framework | React Native + Expo |
+| Navigation | React Navigation v6 (Stack + Bottom Tab) |
+| Storage | @react-native-async-storage/async-storage |
+| Device | expo-image-picker / expo-location |
+| Build | EAS Build (Expo Application Services) |
 
-When you're ready, run:
+---
+
+## 🚀 Cara Menjalankan
 
 ```bash
-npm run reset-project
+git clone https://github.com/username/nama-repo.git
+cd nama-repo
+npm install
+npx expo start
 ```
+Scan QR Code dengan Expo Go di HP.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-### Other setup steps
+## 📦 Download APK
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+[Download APK terbaru](LINK_APK_GITHUB_RELEASE_ATAU_DRIVE)
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🌐 Expo Snack
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+[Buka di Expo Snack](LINK_EXPO_SNACK)
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## 👤 Developer
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Manishaa Rajs Kaur | 243303620221 | 4pagia
+Universitas Prima Indonesia — Prodi Sistem Informasi
+Mata Kuliah: Pemrograman Mobile (TI-MOBILE-01)
