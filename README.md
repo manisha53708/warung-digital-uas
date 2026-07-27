@@ -11,7 +11,7 @@
 
 | Login Screen | Home Screen | Feature Screen |
 |:---:|:---:|:---:|
-| ![Login](assets/screenshots/login.png) | ![Home](assets/screenshots/home.png) | ![Feature](assets/screenshots/feature.png) |
+| ![Login](login.jpeg) | ![Home](home.jpeg) | ![Feature](feature.jpeg) |
 
 ---
 
